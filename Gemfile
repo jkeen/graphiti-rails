@@ -1,7 +1,7 @@
 source 'https://rubygems.org'
 git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 
-gem "graphiti", github: "graphiti-api/graphiti"
+gem "graphiti", github: "graphiti-api/graphiti", branch: "beta"
 
 # Declare your gem's dependencies in graphiti-rails.gemspec.
 # Bundler will treat runtime dependencies like base dependencies, and
